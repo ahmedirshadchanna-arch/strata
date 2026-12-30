@@ -1,0 +1,15 @@
+[package]
+name = "strata-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[[bin]]
+name = "strata"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+rpassword = "8.0.0"
+strata-core = { path = "../strata-core" }

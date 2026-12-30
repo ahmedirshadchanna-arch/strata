@@ -1,0 +1,8 @@
+/target
+node_modules
+/app/dist
+/app/src-tauri/gen
+/app/icon-source.png
+*.part
+*.pfx
+*.msix

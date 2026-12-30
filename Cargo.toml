@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+# The desktop app is built with `npx tauri build`; a plain `cargo build` would
+# overwrite it with a development build that expects the Vite server.
+default-members = ["crates/strata-core", "crates/strata-cli", "crates/strata-shell"]
+members = ["crates/strata-core", "crates/strata-cli", "app/src-tauri", "crates/strata-shell"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = true
+
+# Compression and crypto are unusably slow unoptimised.
+[profile.dev.package."*"]
+opt-level = 3
