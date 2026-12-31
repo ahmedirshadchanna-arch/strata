@@ -127,7 +127,7 @@ using it to build a RAR compressor.
 
 ## Download
 
-Get the Windows installer from [Releases](https://github.com/ahmedirshadchanna-arch/strata/releases/latest). It is not code-signed, so Windows may warn you before it runs.
+Get the Windows installer from [Releases](https://github.com/muhammadirshad-dev/strata/releases/latest). It is not code-signed, so Windows may warn you before it runs.
 
 ## Licence
 
