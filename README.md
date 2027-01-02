@@ -5,6 +5,8 @@ format. Rust engine, Tauri v2 window, command-line tool, Explorer menu.
 
 Tested on Windows 11. macOS and Linux are untested.
 
+**Download:** get the Windows installer from [Releases](https://github.com/muhammadirshad-dev/strata/releases/latest). It is not code-signed, so Windows may warn you before it runs.
+
 ## Using it
 
 The window is a small file manager. Select files or folders and press **Add**.
@@ -124,10 +126,6 @@ packaging             installer hooks, package manifest
 
 Licensed MIT. RAR reading uses RARLAB's UnRAR source, whose licence forbids
 using it to build a RAR compressor.
-
-## Download
-
-Get the Windows installer from [Releases](https://github.com/muhammadirshad-dev/strata/releases/latest). It is not code-signed, so Windows may warn you before it runs.
 
 ## Licence
 
